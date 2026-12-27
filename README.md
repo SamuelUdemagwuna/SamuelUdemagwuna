@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @SamuelUdemagwuna
 - 👀 I’m interested in software dev and cybersecurity
-- 🌱 I’m currently studying software Engineering
-- 💞️ I’m looking to collaborate on exciting software projects
+- 🌱 I’m currently studying Data Science
+- 💞️ I’m looking to collaborate on exciting software/Data Science projects
 - 📫 How to reach me at samueludemagwuna@gmail.com
 
 <!---
